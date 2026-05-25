@@ -1,0 +1,71 @@
+Create a complete single-file web roulette application called "HANTA SPIN" 
+with the following exact specifications:
+
+## FILE STRUCTURE
+- Single file: index.html
+- Inline CSS inside <style> tags
+- Inline JavaScript inside <script> tags
+- No external dependencies except Google Fonts
+
+## FUNCTIONALITY
+- Roulette wheel with 12 numbered segments (1 to 12)
+- Spins with a SINGLE CLICK on the spin button or the wheel itself
+- Smooth spin animation using CSS/JS with ease-out deceleration
+- Minimum spin duration: 3 seconds
+- Random final position each spin
+- Display winning number in an alert box after spin ends
+- Disable button while spinning to prevent double clicks
+
+## WHEEL DESIGN
+- Canvas element or pure CSS/SVG wheel (prefer Canvas for smoothness)
+- 12 equal segments, each 30 degrees
+- Alternating colors: #0d1f0d (dark green) and #0a0a0a (black)
+- Segment borders: #39ff14 (neon green), 2px
+- Numbers 1-12 in each segment, font color: #39ff14
+- Number font: "Orbitron" from Google Fonts, bold
+- A fixed pointer/arrow at the top styled as a biohazard needle
+
+## VISUAL THEME — HANTAVIRUS / BIOHAZARD LABORATORY
+- Background: #050505 with a radial gradient using #0a1a0a and #000000
+- Add a subtle CSS background pattern simulating a virus cell texture 
+  (use repeating radial-gradient or SVG pattern)
+- Main title: "HANTA SPIN ☣" 
+  - Color: #39ff14
+  - Font: "Orbitron", 2.5rem, bold
+  - Text-shadow neon glow effect: 0 0 10px #39ff14, 0 0 20px #39ff14, 
+    0 0 40px #00ff00
+- Biohazard symbol ☣ displayed above and below the wheel as decoration
+- Color palette strictly: #39ff14, #00ff00, #0a0a0a, #0d2e0d, #1a1a1a
+
+## SPIN BUTTON
+- Text: "⚠ GIRAR ⚠"
+- Style: emergency laboratory button aesthetic
+- Background: #0d2e0d
+- Border: 2px solid #39ff14
+- Color: #39ff14
+- Font: "Orbitron"
+- Box-shadow: 0 0 15px #39ff14
+- On hover: background changes to #39ff14, color to #000000
+- Transition: 0.2s ease
+
+## RESULT DISPLAY
+- Show winning number inside a styled box after spin
+- Box style: border 2px solid #39ff14, background #0a1a0a, 
+  neon glow shadow
+- Label: "☣ NÚMERO INFECTADO: [number] ☣"
+- Font: "Orbitron", large size
+- Add a CSS keyframe flicker/blink animation on the result box 
+  when result appears
+
+## RESPONSIVE
+- Center everything vertically and horizontally
+- Works on mobile and desktop
+- Wheel max-width: 400px, scales down on small screens
+
+## CODE QUALITY
+- Clean, commented JavaScript
+- Use requestAnimationFrame for smooth animation
+- No jQuery, no frameworks, pure vanilla JS
+- All code inside one index.html file
+
+Output ONLY the complete index.html file, ready to open in a browser.
